@@ -1,0 +1,33 @@
+body {
+    font-family: Arial;
+    margin: 0;
+}
+
+/* Navbar */
+header {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px;
+    background: black;
+    color: white;
+}
+
+nav a {
+    color: white;
+    margin: 10px;
+    text-decoration: none;
+}
+
+/* Hero */
+.hero {
+    text-align: center;
+    padding: 100px;
+    background: #f4f4f4;
+}
+
+/* Card */
+.card {
+    border: 1px solid #ddd;
+    padding: 20px;
+    margin: 20px;
+}
